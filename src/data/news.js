@@ -1,0 +1,70 @@
+import { IMAGES } from './images';
+
+export const NEWS_ARTICLES = [
+  {
+    id: 'n1',
+    category: 'Digital Dentistry',
+    categoryAr: 'طب الأسنان الرقمي',
+    date: '2026-12-18',
+    source: 'Editorial Sample • Batch 7 Hub',
+    image: IMAGES.digital,
+    titleEn: 'How Intraoral Scanners Are Transforming Pre-Clinical Prosthodontics',
+    titleAr: 'كيف تُحدث الماسحات الضوئية الفموية تحولاً في تعليم التركيبات؟',
+    descEn: 'An accessible look at digital impressions, chairside accuracy, and how students benefit from 3D visualization during crown preparations.',
+    descAr: 'نظرة مبسطة حول الطبعات الرقمية ودقة النماذج ثلاثية الأبعاد وكيف تساعد الطلاب في تقييم تحضير التيجان بدقة أعلى.',
+    bodyEn: [
+      'Digital impressions have moved from specialized clinics into everyday dental education. Intraoral scanners capture high-resolution 3D surface geometry of prepared teeth without traditional elastomeric trays.',
+      'For students learning fixed prosthodontics, instant digital feedback helps highlight undercuts, finish-line continuity, and occlusal clearance before a lab technician ever pours a cast.',
+      'As digital workflows expand across dental schools, combining solid manual fundamentals with digital literacy prepares graduates for modern clinical practice.',
+    ],
+    bodyAr: [
+      'انتقلت الطبعات الرقمية من العيادات التخصصية المتقدمة إلى صميم التعليم الجامعي. تلتقط الماسحات الفموية هندسة سطح السن بدقة عالية ثلاثية الأبعاد دون الحاجة لقوالب الطبعات التقليدية.',
+      'بالنسبة لطلاب التركيبات الثابتة، توفر المراجعة الرقمية الفورية فرصة ممتازة لاكتشاف مناطق الإعاقة (Undercuts)، ووضوح خط الإنهاء، والمسافة الإطباقية المطلوبة للتعويض.',
+      'ومع اتساع نطاق التحول الرقمي عالمياً، يصبح الجمع بين المهارة اليدوية الأساسية والفهم الرقمي ميزة حقيقية لأطباء أسنان المستقبل.',
+    ],
+  },
+  {
+    id: 'n2',
+    category: 'AI in Dentistry',
+    categoryAr: 'الذكاء الاصطناعي في طب الأسنان',
+    date: '2026-12-10',
+    source: 'Editorial Sample • Batch 7 Hub',
+    image: IMAGES.hero,
+    titleEn: 'AI-Assisted Radiographic Screening: What Dental Students Should Know',
+    titleAr: 'الذكاء الاصطناعي في قراءة الأشعة السنية: ما الذي يجب أن يعرفه الطالب؟',
+    descEn: 'Understanding how machine learning models flag early interproximal caries and periapical radiolucencies while keeping clinical judgment central.',
+    descAr: 'فهم دور نماذج التعلم الآلي في رصد التسوس المبكر وآفات الذروة في صور الأشعة، مع بقاء الحكم السريري للطبيب هو الأساس.',
+    bodyEn: [
+      'Modern dental imaging tools increasingly integrate pattern-recognition algorithms designed to highlight subtle enamel demineralization, bone loss, and endodontic lesions.',
+      'Rather than replacing clinical diagnosis, these systems function as a structured second opinion—encouraging students to double-check anatomical landmarks and verify findings clinically.',
+      'Critical evaluation of sensitivity, specificity, and dataset bias remains an essential research skill for young dentists entering an AI-augmented clinic.',
+    ],
+    bodyAr: [
+      'تدمج أدوات التصوير السني الحديثة بشكل متزايد خوارزميات التعرف على الأنماط للمساعدة في إبراز التغيرات المبكرة في المينا وفقدان العظم والآفات الذروية.',
+      'لا تهدف هذه الأنظمة إلى استبدال الطبيب، بل تعمل كرأي ثانٍ منظم يساعد الطالب على تدقيق المعالم التشريحية ومقارنتها بالفحص السريري.',
+      'ويبقى فهم الدقة العلمية والانحيازات المحتملة في البيانات مهارة بحثية أساسية لكل طالب طب أسنان معاصر.',
+    ],
+  },
+  {
+    id: 'n3',
+    category: 'Clinical Education',
+    categoryAr: 'التعليم السريري',
+    date: '2026-11-29',
+    source: 'Editorial Sample • Batch 7 Hub',
+    image: IMAGES.carving,
+    titleEn: 'Mastering Tooth Morphology: Why Wax Carving Still Builds Better Clinicians',
+    titleAr: 'إتقان تشريح الأسنان: لماذا يبني النحت بالشمع أطباء أكثر مهارة؟',
+    descEn: 'Developing psychomotor control, groove symmetry, and proximal contact awareness through hands-on dental carving labs.',
+    descAr: 'تطوير التآزر البصري الحركي، وفهم خطوط النمو ونقاط التماس من خلال تدريبات معمل النحت اليدوي.',
+    bodyEn: [
+      'Even in the era of CAD/CAM restorations, manual wax carving trains the eye and hand to respect marginal ridges, embrasures, and physiologic contours.',
+      'Students who practice structured carving consistently perform more predictable composite sculpting and crown adjustments during their clinical years.',
+      'Focus on proportion first: establish clean buccal-lingual and mesial-distal outlines before refining developmental grooves and triangular ridges.',
+    ],
+    bodyAr: [
+      'حتى في عصر التصميم والتصنيع الرقمي (CAD/CAM)، يدرّب النحت اليدوي بالشمع العين واليد على احترام الحواف الحدية والفراغات البينية والانحناءات الفسيولوجية الطبيعية.',
+      'تشير الخبرات التعليمية إلى أن الطلاب الذين يتقنون النحت المخبري يكون أداؤهم أكثر دقة وثقة عند بناء الحشوات التجميلية وتعديل الإطباق في العيادة.',
+      'القاعدة الذهبية في المعمل هي البدء بالنسب الخارجية والأبعاد الأساسية قبل الانشغال بتفاصيل الميازيب والحدبات الدقيقة.',
+    ],
+  },
+];
