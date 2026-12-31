@@ -30,3 +30,56 @@ body {
 .font-display { font-family: 'Alexandria', sans-serif; }
 .hero-bg { background: radial-gradient(ellipse at 40% 45%, #1273D6, #0957B4 50%, #07408F); }
 :focus-visible { outline: 2px solid #9BE7FF; outline-offset: 2px; }
+
+/* Subtle cinematic image & interaction animations */
+@keyframes heroSlowZoom {
+  0% { transform: scale(1.0); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1.0); }
+}
+
+@keyframes softFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-bg-zoom {
+  animation: heroSlowZoom 20s ease-in-out infinite;
+  will-change: transform;
+}
+
+.fade-up {
+  animation: softFadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.media-card {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.media-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -15px rgba(7, 64, 143, 0.25);
+}
+.media-card:active {
+  transform: scale(0.985);
+}
+.media-card img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+}
+.media-card:hover img {
+  transform: scale(1.06);
+}
+.media-card:active img {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-zoom, .fade-up {
+    animation: none;
+  }
+}

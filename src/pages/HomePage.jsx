@@ -37,7 +37,7 @@ export default function HomePage({ isAr, t, DirArrow, navigate, setPage, setActi
           <div className="grid lg:grid-cols-12 gap-8 items-start">
             <article
               onClick={() => { setPage('news'); setActiveArticleId(leadArticle.id); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-              className="lg:col-span-7 group cursor-pointer space-y-4"
+              className="lg:col-span-7 media-card group cursor-pointer space-y-4 p-2 rounded-2xl"
             >
               <div className="aspect-[16/10] rounded-2xl overflow-hidden border border-slate-200 bg-slate-50">
                 <img src={leadArticle.image} alt="" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
@@ -61,7 +61,7 @@ export default function HomePage({ isAr, t, DirArrow, navigate, setPage, setActi
                 <article
                   key={art.id}
                   onClick={() => { setPage('news'); setActiveArticleId(art.id); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-                  className="py-5 first:pt-0 group cursor-pointer grid grid-cols-12 gap-4 items-center"
+                  className="py-5 first:pt-0 media-card group cursor-pointer p-2 rounded-2xl grid grid-cols-12 gap-4 items-center"
                 >
                   <div className="col-span-8 space-y-1.5">
                     <div className="text-[11px] font-bold text-[#07408F]">{isAr ? art.categoryAr : art.category}</div>
