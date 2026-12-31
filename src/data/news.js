@@ -4,7 +4,7 @@ export const NEWS_ARTICLES = [
   {
     id: 'n1',
     category: 'Digital Dentistry',
-    categoryAr: 'طب الأسنان الرقمي',
+    categoryAr: 'Digital Dentistry',
     date: '2026-12-18',
     source: 'Editorial Sample • Batch 7 Hub',
     image: IMAGES.digital,
@@ -26,7 +26,7 @@ export const NEWS_ARTICLES = [
   {
     id: 'n2',
     category: 'AI in Dentistry',
-    categoryAr: 'الذكاء الاصطناعي في طب الأسنان',
+    categoryAr: 'AI in Dentistry',
     date: '2026-12-10',
     source: 'Editorial Sample • Batch 7 Hub',
     image: IMAGES.hero,
@@ -48,7 +48,7 @@ export const NEWS_ARTICLES = [
   {
     id: 'n3',
     category: 'Clinical Education',
-    categoryAr: 'التعليم السريري',
+    categoryAr: 'Clinical Education',
     date: '2026-11-29',
     source: 'Editorial Sample • Batch 7 Hub',
     image: IMAGES.carving,

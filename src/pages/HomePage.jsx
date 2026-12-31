@@ -17,13 +17,13 @@ export default function HomePage({ isAr, t, DirArrow, navigate, setPage, setActi
     <div className="bg-white pb-8">
       {/* Editorial Hero Masthead */}
       <section className="bg-[#F8FAFC] border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 grid lg:grid-cols-12 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-[#0369A1]">
               <GraduationCap className="w-3.5 h-3.5" />
               <span>{t.hero.badge}</span>
             </div>
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-[#0F172A] leading-[1.2] tracking-tight">
+            <h1 className="font-editorial text-2xl sm:text-4xl lg:text-5xl font-bold text-[#0F172A] leading-[1.28] tracking-tight">
               {t.hero.title}
             </h1>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
@@ -32,17 +32,17 @@ export default function HomePage({ isAr, t, DirArrow, navigate, setPage, setActi
             <p className="text-sm font-semibold text-[#0369A1] border-s-2 border-[#0369A1] ps-3">
               “{t.slogan}”
             </p>
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row gap-3 pt-2">
               <button
                 onClick={() => navigate('library')}
-                className="px-6 py-3 rounded-xl bg-[#0369A1] hover:bg-[#075985] text-white font-bold text-sm transition-colors flex items-center gap-2"
+                className="w-full sm:w-auto justify-center px-6 py-3 rounded-xl bg-[#0369A1] hover:bg-[#075985] text-white font-bold text-sm transition-colors flex items-center gap-2"
               >
                 <span>{t.hero.ctaPrimary}</span>
                 <DirArrow className="w-4 h-4" />
               </button>
               <button
                 onClick={() => navigate('about')}
-                className="px-6 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-[#0F172A] font-bold text-sm transition-colors"
+                className="w-full sm:w-auto text-center px-6 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-[#0F172A] font-bold text-sm transition-colors"
               >
                 {t.hero.ctaSecondary}
               </button>
@@ -69,7 +69,7 @@ export default function HomePage({ isAr, t, DirArrow, navigate, setPage, setActi
 
       {/* Quiet Editorial Stats Bar */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-slate-200">
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 divide-slate-200">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 py-5">
           {[
             { value: '9', label: t.stats.hubs, icon: Layers },
             { value: '6+', label: t.stats.resources, icon: BookOpen },
@@ -78,7 +78,7 @@ export default function HomePage({ isAr, t, DirArrow, navigate, setPage, setActi
           ].map((stat, i) => {
             const Icon = stat.icon;
             return (
-              <div key={i} className="py-6 px-4 flex items-center gap-3.5">
+              <div key={i} className="p-3 sm:p-4 rounded-xl bg-[#F8FAFC] border border-slate-100 flex items-center gap-3">
                 <Icon className="w-5 h-5 text-[#0369A1] shrink-0" />
                 <div>
                   <div className="text-2xl font-extrabold text-[#0F172A] leading-none">{stat.value}</div>
@@ -90,7 +90,7 @@ export default function HomePage({ isAr, t, DirArrow, navigate, setPage, setActi
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 pt-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-20 pt-10 sm:pt-16">
         {/* Featured Editorial News (1 Large Lead Story + 2 Side Stories) */}
         <section className="space-y-8">
           <div className="flex items-end justify-between gap-4 border-b border-slate-200 pb-4">

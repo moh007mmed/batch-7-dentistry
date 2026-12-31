@@ -4,10 +4,25 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
   background-color: #FFFFFF;
   color: #0F172A;
+  font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: 'Source Serif 4', 'IBM Plex Sans Arabic', Georgia, serif;
+}
+
+/* Keep medical English terms crisp and properly bidirectional inside Arabic text */
+.med-term {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
 }

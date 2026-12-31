@@ -4,11 +4,11 @@ export const SKILLS_GUIDES = [
   {
     id: 's1',
     level: 'Pre-Clinical',
-    levelAr: 'ما قبل السريري',
+    levelAr: 'Pre-Clinical',
     duration: '45 min',
     image: IMAGES.carving,
     titleEn: 'Wax Carving: Mandibular First Molar (#36)',
-    titleAr: 'نحت الشمع: الرحى الأولى السفلية (#36)',
+    titleAr: 'Wax Carving: Mandibular First Molar (#36)',
     summaryEn: 'Build balanced 5-cusp morphology, clean buccal grooves, and accurate lingual convergence.',
     summaryAr: 'تعلم بناء التوازن بين الحدبات الخمس والميازيب الشدقية والميل اللساني الصحيح.',
     objectivesEn: [
@@ -59,11 +59,11 @@ export const SKILLS_GUIDES = [
   {
     id: 's2',
     level: 'Clinical Prep',
-    levelAr: 'تجهيز سريري',
+    levelAr: 'Clinical Prep',
     duration: '25 min',
     image: IMAGES.digital,
     titleEn: 'Essential Dental Examination Tray & Instrument Ergonomics',
-    titleAr: 'ترتيب صينية الفحص السني ومسك الأدوات الأساسية',
+    titleAr: 'Examination Tray & Instrument Ergonomics',
     summaryEn: 'Master the core four instruments (Mirror, Explorer, Probe, Tweezer) and fulcrum stability.',
     summaryAr: 'إتقان استخدام الأدوات الأربع الأساسية (المرآة، المسبار، المجس اللثوي، والملقط) مع نقاط الارتكاز.',
     objectivesEn: [

@@ -230,8 +230,8 @@ export default function App() {
   return (
     <div
       dir={isAr ? 'rtl' : 'ltr'}
-      className="min-h-screen bg-[#F8FAFC] text-[#0F172A] selection:bg-[#0369A1]/20 selection:text-[#0F172A]"
-      style={{ fontFamily: isAr ? "'Cairo', 'Inter', system-ui, sans-serif" : "'Inter', 'Cairo', system-ui, sans-serif" }}
+      className="min-h-screen w-full overflow-x-hidden bg-white text-[#0F172A] selection:bg-[#0369A1]/20 selection:text-[#0F172A]"
+      style={{ fontFamily: isAr ? "'IBM Plex Sans Arabic', 'IBM Plex Sans', system-ui, sans-serif" : "'IBM Plex Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif" }}
     >
       <Header
         isAr={isAr}
