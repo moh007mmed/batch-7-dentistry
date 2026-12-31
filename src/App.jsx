@@ -230,8 +230,8 @@ export default function App() {
   return (
     <div
       dir={isAr ? 'rtl' : 'ltr'}
-      className="min-h-screen w-full overflow-x-hidden bg-white text-[#0F172A] selection:bg-[#0369A1]/20 selection:text-[#0F172A]"
-      style={{ fontFamily: isAr ? "'IBM Plex Sans Arabic', 'IBM Plex Sans', system-ui, sans-serif" : "'IBM Plex Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif" }}
+      className="min-h-screen w-full overflow-x-hidden bg-white text-[#0F172A] selection:bg-[#0B63C4]/20 selection:text-[#0F172A]"
+      style={{ fontFamily: isAr ? "'Readex Pro', 'Readex Pro', system-ui, sans-serif" : "'Readex Pro', 'Readex Pro', system-ui, sans-serif" }}
     >
       <Header
         isAr={isAr}

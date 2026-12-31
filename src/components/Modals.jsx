@@ -31,7 +31,7 @@ export default function Modals({
         <div className="fixed inset-0 z-50 bg-[#0F172A]/60 backdrop-blur-sm p-4 flex items-start justify-center pt-20" onClick={() => setSearchOpen(false)}>
           <div className="bg-white rounded-3xl w-full max-w-xl shadow-2xl p-5 space-y-4" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
-              <Search className="w-5 h-5 text-[#0369A1]" />
+              <Search className="w-5 h-5 text-[#0B63C4]" />
               <input
                 autoFocus
                 value={searchQuery}
@@ -56,7 +56,7 @@ export default function Modals({
                     className="w-full text-start p-3 rounded-xl hover:bg-[#F8FAFC] flex items-center justify-between gap-2"
                   >
                     <span className="text-sm font-semibold text-[#0F172A]">{res.label}</span>
-                    <span className="text-[11px] font-bold text-[#0369A1] bg-[#0369A1]/10 px-2 py-0.5 rounded-full shrink-0">
+                    <span className="text-[11px] font-bold text-[#0B63C4] bg-[#0B63C4]/10 px-2 py-0.5 rounded-full shrink-0">
                       {res.type}
                     </span>
                   </button>
@@ -73,7 +73,7 @@ export default function Modals({
           <div className="bg-white rounded-3xl w-full max-w-lg p-6 shadow-2xl space-y-4" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-start justify-between gap-3">
               <div>
-                <span className="text-[11px] font-bold text-[#0369A1]">{activeResource.year} • {isAr ? activeResource.subjectAr : activeResource.subject}</span>
+                <span className="text-[11px] font-bold text-[#0B63C4]">{activeResource.year} • {isAr ? activeResource.subjectAr : activeResource.subject}</span>
                 <h3 className="text-lg font-extrabold text-[#0F172A] mt-1">{isAr ? activeResource.titleAr : activeResource.titleEn}</h3>
               </div>
               <button onClick={() => setActiveResource(null)} className="p-1.5 rounded-xl hover:bg-slate-100">
@@ -82,7 +82,7 @@ export default function Modals({
             </div>
             <p className="text-sm text-slate-600 leading-relaxed">{isAr ? activeResource.descAr : activeResource.descEn}</p>
             <div className="p-3.5 rounded-2xl bg-[#F8FAFC] text-xs text-slate-600 flex items-start gap-2">
-              <Info className="w-4 h-4 text-[#0369A1] shrink-0 mt-0.5" />
+              <Info className="w-4 h-4 text-[#0B63C4] shrink-0 mt-0.5" />
               <span>{t.library.downloadInfo}</span>
             </div>
             <div className="flex gap-2 pt-2">
@@ -111,7 +111,7 @@ export default function Modals({
           <div className="bg-white rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl space-y-5" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-start justify-between gap-3">
               <div>
-                <span className="text-xs font-bold text-[#0369A1]">{isAr ? activeSkill.levelAr : activeSkill.level} • {activeSkill.duration}</span>
+                <span className="text-xs font-bold text-[#0B63C4]">{isAr ? activeSkill.levelAr : activeSkill.level} • {activeSkill.duration}</span>
                 <h3 className="text-2xl font-extrabold text-[#0F172A] mt-1">{isAr ? activeSkill.titleAr : activeSkill.titleEn}</h3>
               </div>
               <button onClick={() => setActiveSkill(null)} className="p-1.5 rounded-xl hover:bg-slate-100">
@@ -164,7 +164,7 @@ export default function Modals({
         <div className="fixed inset-0 z-50 bg-[#0F172A]/60 backdrop-blur-sm p-4 flex items-center justify-center" onClick={() => setActiveEvent(null)}>
           <div className="bg-white rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-4" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-start justify-between gap-2">
-              <span className="text-xs font-bold text-[#0369A1]">{activeEvent.date}</span>
+              <span className="text-xs font-bold text-[#0B63C4]">{activeEvent.date}</span>
               <button onClick={() => setActiveEvent(null)} className="p-1 rounded-lg hover:bg-slate-100">
                 <X className="w-5 h-5 text-slate-500" />
               </button>
@@ -172,12 +172,12 @@ export default function Modals({
             <h3 className="text-xl font-extrabold text-[#0F172A]">{isAr ? activeEvent.titleAr : activeEvent.titleEn}</h3>
             <p className="text-sm text-slate-600">{isAr ? activeEvent.descAr : activeEvent.descEn}</p>
             <div className="text-xs text-slate-500 flex items-center gap-1.5 bg-[#F8FAFC] p-3 rounded-xl">
-              <MapPin className="w-4 h-4 text-[#0369A1]" />
+              <MapPin className="w-4 h-4 text-[#0B63C4]" />
               <span>{isAr ? activeEvent.locationAr : activeEvent.locationEn}</span>
             </div>
             <button
               onClick={() => toggleSaveEvent(activeEvent.id)}
-              className="w-full py-2.5 rounded-xl bg-[#0369A1] text-white font-bold text-sm"
+              className="w-full py-2.5 rounded-xl bg-[#0B63C4] text-white font-bold text-sm"
             >
               {savedEvents.includes(activeEvent.id) ? t.common.saved : t.common.save}
             </button>
@@ -204,7 +204,7 @@ export default function Modals({
       {/* Toast Notification */}
       {toast && (
         <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-[#0F172A] text-white px-5 py-3 rounded-2xl shadow-xl border border-white/15 text-xs sm:text-sm font-semibold flex items-center gap-2 max-w-[90vw]">
-          <CheckCircle2 className="w-4 h-4 text-[#0284C7] shrink-0" />
+          <CheckCircle2 className="w-4 h-4 text-[#1283E0] shrink-0" />
           <span>{toast}</span>
         </div>
       )}

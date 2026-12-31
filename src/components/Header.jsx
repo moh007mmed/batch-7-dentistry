@@ -72,7 +72,7 @@ export default function Header({
   return (
     <header className="sticky top-0 z-40">
       {/* Serene Architectural Blue Header */}
-      <div className="bg-[#0B3550]/95 backdrop-blur-md border-b border-white/15">
+      <div className="bg-[#07408F]/95 backdrop-blur-md border-b border-white/15">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2">
           <button onClick={() => navigate('home')} className="text-start focus:outline-none min-w-0">
             <Batch7Logo light />
@@ -99,7 +99,7 @@ export default function Header({
       </div>
 
       {/* Attached Minimal Text-Only Navbar */}
-      <nav aria-label="Main Navigation" className="bg-[#0F4C6E]/95 backdrop-blur-md text-white border-b border-white/15">
+      <nav aria-label="Main Navigation" className="bg-[#07408F]/95 backdrop-blur-md text-white border-b border-white/15">
         <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 h-11 flex items-center justify-between sm:justify-start gap-1 sm:gap-2">
           {mainNav.map((item) => {
             const active = page === item.id;
@@ -113,7 +113,7 @@ export default function Header({
               >
                 <span className="sm:hidden">{item.mobileLabel || item.label}</span>
                 <span className="hidden sm:inline">{item.label}</span>
-                {active && <span className="absolute bottom-0 inset-x-0 h-[2px] bg-[#BAE6FD]" />}
+                {active && <span className="absolute bottom-0 inset-x-0 h-[2px] bg-[#9BE7FF]" />}
               </button>
             );
           })}
@@ -129,18 +129,18 @@ export default function Header({
             >
               {showMoreHint && !hasOpenedMore && (
                 <span className="absolute top-1.5 end-1 flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#BAE6FD] opacity-80" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-[#BAE6FD]" />
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#9BE7FF] opacity-80" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-[#9BE7FF]" />
                 </span>
               )}
               <span>{t.nav.more}</span>
               <span className="text-[10px] leading-none">{moreMenuOpen ? '▴' : '▾'}</span>
-              {isMoreActive && <span className="absolute bottom-0 inset-x-0 h-[2px] bg-[#BAE6FD]" />}
+              {isMoreActive && <span className="absolute bottom-0 inset-x-0 h-[2px] bg-[#9BE7FF]" />}
             </button>
 
             {showMoreHint && !hasOpenedMore && !moreMenuOpen && (
               <div
-                className={`absolute top-full mt-2 w-52 bg-[#082436] text-white text-[11px] font-medium rounded-lg px-3 py-2 shadow-xl z-50 border border-white/15 ${
+                className={`absolute top-full mt-2 w-52 bg-[#041F47] text-white text-[11px] font-medium rounded-lg px-3 py-2 shadow-xl z-50 border border-white/15 ${
                   isAr ? 'left-0' : 'right-0'
                 }`}
               >
@@ -152,7 +152,7 @@ export default function Header({
 
             {moreMenuOpen && (
               <div
-                className={`absolute top-full mt-0 w-60 bg-[#0B3550] text-white rounded-b-xl shadow-2xl border border-white/15 border-t-0 py-1.5 z-50 ${
+                className={`absolute top-full mt-0 w-60 bg-[#07408F] text-white rounded-b-xl shadow-2xl border border-white/15 border-t-0 py-1.5 z-50 ${
                   isAr ? 'left-0' : 'right-0'
                 }`}
               >
@@ -164,7 +164,7 @@ export default function Header({
                       onClick={() => navigate(item.id)}
                       className={`w-full text-start px-4 py-2.5 text-xs sm:text-sm font-medium transition-colors ${
                         active
-                          ? 'bg-white/15 text-[#BAE6FD] border-s-2 border-[#BAE6FD]'
+                          ? 'bg-white/15 text-[#9BE7FF] border-s-2 border-[#9BE7FF]'
                           : 'text-sky-100/90 hover:bg-white/10 hover:text-white'
                       }`}
                     >

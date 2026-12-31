@@ -5,7 +5,7 @@ export default function Batch7Logo({ light = false }) {
     <div className="flex items-center gap-2.5 shrink-0">
       <div
         className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg flex items-center justify-center ${
-          light ? 'bg-white/15 border border-white/25' : 'bg-[#0F4C6E]'
+          light ? 'bg-white/15 border border-white/25' : 'bg-[#07408F]'
         }`}
       >
         <svg viewBox="0 0 36 36" className="w-5 h-5" fill="none">
@@ -15,7 +15,7 @@ export default function Batch7Logo({ light = false }) {
             strokeWidth="2.2"
             strokeLinejoin="round"
           />
-          <circle cx="18" cy="15.5" r="2" fill="#BAE6FD" />
+          <circle cx="18" cy="15.5" r="2" fill="#9BE7FF" />
         </svg>
       </div>
       <div className="leading-tight">
@@ -24,7 +24,7 @@ export default function Batch7Logo({ light = false }) {
             light ? 'text-white' : 'text-[#0F172A]'
           }`}
         >
-          Batch 7 <span className={light ? 'text-[#BAE6FD]' : 'text-[#0F4C6E]'}>Dentistry</span>
+          Batch 7 <span className={light ? 'text-[#9BE7FF]' : 'text-[#07408F]'}>Dentistry</span>
         </div>
         <div
           className={`text-[10px] font-medium hidden sm:block ${

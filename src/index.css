@@ -10,13 +10,13 @@ html {
 body {
   background-color: #FFFFFF;
   color: #0F172A;
-  font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', system-ui, sans-serif;
+  font-family: 'Readex Pro', 'Readex Pro', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
 .font-editorial {
-  font-family: 'Source Serif 4', 'IBM Plex Sans Arabic', Georgia, serif;
+  font-family: 'Alexandria', 'Readex Pro', sans-serif;
 }
 
 /* Keep medical English terms crisp and properly bidirectional inside Arabic text */
@@ -24,5 +24,9 @@ body {
   direction: ltr;
   unicode-bidi: isolate;
   display: inline-block;
-  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  font-family: 'Readex Pro', system-ui, sans-serif;
 }
+
+.font-display { font-family: 'Alexandria', sans-serif; }
+.hero-bg { background: radial-gradient(ellipse at 40% 45%, #1273D6, #0957B4 50%, #07408F); }
+:focus-visible { outline: 2px solid #9BE7FF; outline-offset: 2px; }

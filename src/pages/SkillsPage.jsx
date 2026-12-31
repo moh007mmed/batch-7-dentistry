@@ -18,7 +18,7 @@ export default function SkillsPage({ isAr, t, setActiveSkill }) {
                   <div className="p-6 flex-1 flex flex-col justify-between gap-4">
                     <div className="space-y-2">
                       <div className="flex items-center gap-2 text-xs font-bold">
-                        <span className="px-2.5 py-0.5 rounded-full bg-[#0369A1]/10 text-[#0369A1]">{isAr ? sk.levelAr : sk.level}</span>
+                        <span className="px-2.5 py-0.5 rounded-full bg-[#0B63C4]/10 text-[#0B63C4]">{isAr ? sk.levelAr : sk.level}</span>
                         <span className="text-slate-500 flex items-center gap-1"><Clock className="w-3.5 h-3.5" />{sk.duration}</span>
                       </div>
                       <h2 className="text-xl font-extrabold text-[#0F172A]">{isAr ? sk.titleAr : sk.titleEn}</h2>
@@ -26,7 +26,7 @@ export default function SkillsPage({ isAr, t, setActiveSkill }) {
                     </div>
                     <button
                       onClick={() => setActiveSkill(sk)}
-                      className="self-start px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-[#0369A1] text-white text-sm font-bold transition-colors"
+                      className="self-start px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-[#0B63C4] text-white text-sm font-bold transition-colors"
                     >
                       {t.skills.openGuide}
                     </button>

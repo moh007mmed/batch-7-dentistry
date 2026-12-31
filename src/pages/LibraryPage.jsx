@@ -17,7 +17,7 @@ export default function LibraryPage({ isAr, t, libSearch, setLibSearch, libYear,
                   value={libSearch}
                   onChange={(e) => setLibSearch(e.target.value)}
                   placeholder={t.common.search}
-                  className={`w-full py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0369A1] ${
+                  className={`w-full py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0B63C4] ${
                     isAr ? 'pr-9 pl-3' : 'pl-9 pr-3'
                   }`}
                 />
@@ -26,7 +26,7 @@ export default function LibraryPage({ isAr, t, libSearch, setLibSearch, libYear,
               <select
                 value={libYear}
                 onChange={(e) => setLibYear(e.target.value)}
-                className="py-2.5 px-3 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0369A1]"
+                className="py-2.5 px-3 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0B63C4]"
               >
                 <option value="All">{t.library.year}: {t.common.all}</option>
                 {['Year 1', 'Year 2', 'Year 3', 'Year 4'].map((y) => (
@@ -37,7 +37,7 @@ export default function LibraryPage({ isAr, t, libSearch, setLibSearch, libYear,
               <select
                 value={libType}
                 onChange={(e) => setLibType(e.target.value)}
-                className="py-2.5 px-3 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0369A1]"
+                className="py-2.5 px-3 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0B63C4]"
               >
                 <option value="All">{t.library.type}: {t.common.all}</option>
                 {['Lecture Notes', 'Study Guide', 'Practical Manual', 'Past Exams', 'Reference'].map((ty) => (
@@ -49,7 +49,7 @@ export default function LibraryPage({ isAr, t, libSearch, setLibSearch, libYear,
                 onClick={() => setShowSavedOnly((v) => !v)}
                 className={`py-2.5 px-4 rounded-xl text-sm font-bold flex items-center justify-center gap-2 transition-all ${
                   showSavedOnly
-                    ? 'bg-[#0369A1] text-white'
+                    ? 'bg-[#0B63C4] text-white'
                     : 'bg-[#F8FAFC] border border-slate-200 text-[#0F172A] hover:bg-slate-100'
                 }`}
               >
@@ -79,14 +79,14 @@ export default function LibraryPage({ isAr, t, libSearch, setLibSearch, libYear,
                         <div className="flex items-center justify-between gap-2">
                           <div className="flex items-center gap-1.5 flex-wrap">
                             <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#0F172A] text-white">{res.year}</span>
-                            <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[#0369A1]/10 text-[#0369A1]">
+                            <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[#0B63C4]/10 text-[#0B63C4]">
                               {isAr ? res.subjectAr : res.subject}
                             </span>
                           </div>
                           <button
                             onClick={() => toggleSaveResource(res.id)}
                             aria-label="Bookmark"
-                            className={`p-1.5 rounded-lg transition-colors ${isSaved ? 'text-[#0369A1] bg-[#0369A1]/10' : 'text-slate-400 hover:bg-slate-100'}`}
+                            className={`p-1.5 rounded-lg transition-colors ${isSaved ? 'text-[#0B63C4] bg-[#0B63C4]/10' : 'text-slate-400 hover:bg-slate-100'}`}
                           >
                             {isSaved ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}
                           </button>

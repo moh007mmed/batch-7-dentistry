@@ -19,7 +19,7 @@ export default function AboutPage({ isAr, t }) {
                 const Icon = card.icon;
                 return (
                   <div key={idx} className="bg-white rounded-3xl p-6 border border-slate-200/70 shadow-sm space-y-3">
-                    <div className="w-11 h-11 rounded-2xl bg-[#0369A1]/15 text-[#0369A1] flex items-center justify-center">
+                    <div className="w-11 h-11 rounded-2xl bg-[#0B63C4]/15 text-[#0B63C4] flex items-center justify-center">
                       <Icon className="w-5 h-5" />
                     </div>
                     <h2 className="text-lg font-extrabold text-[#0F172A]">{card.title}</h2>

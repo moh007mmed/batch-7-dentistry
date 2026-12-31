@@ -30,7 +30,7 @@ export default function GalleryPage({ isAr, t, galleryFilter, setGalleryFilter, 
                     <img src={item.image} alt="" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                   </div>
                   <div className="p-4">
-                    <div className="text-[11px] font-bold text-[#0369A1]">{isAr ? item.categoryAr : item.category}</div>
+                    <div className="text-[11px] font-bold text-[#0B63C4]">{isAr ? item.categoryAr : item.category}</div>
                     <div className="font-bold text-sm text-[#0F172A] mt-0.5">{isAr ? item.titleAr : item.titleEn}</div>
                   </div>
                 </button>

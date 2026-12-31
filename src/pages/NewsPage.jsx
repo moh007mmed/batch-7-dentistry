@@ -9,14 +9,14 @@ export default function NewsPage({ isAr, t, DirArrow, activeArticle, setActiveAr
                 <div className="p-6 sm:p-8 space-y-6">
                   <button
                     onClick={() => setActiveArticleId(null)}
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0369A1] hover:underline"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B63C4] hover:underline"
                   >
                     {isAr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
                     {t.common.back}
                   </button>
                   <div className="space-y-2">
                     <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500">
-                      <span className="px-3 py-1 rounded-full bg-[#0369A1]/10 text-[#0369A1] font-bold">
+                      <span className="px-3 py-1 rounded-full bg-[#0B63C4]/10 text-[#0B63C4] font-bold">
                         {isAr ? activeArticle.categoryAr : activeArticle.category}
                       </span>
                       <span>{activeArticle.date}</span>
@@ -73,13 +73,13 @@ export default function NewsPage({ isAr, t, DirArrow, activeArticle, setActiveAr
                       <div className="p-5 flex-1 flex flex-col justify-between gap-3">
                         <div className="space-y-2">
                           <div className="flex items-center justify-between text-xs">
-                            <span className="font-bold text-[#0369A1]">{isAr ? art.categoryAr : art.category}</span>
+                            <span className="font-bold text-[#0B63C4]">{isAr ? art.categoryAr : art.category}</span>
                             <span className="text-slate-500">{art.date}</span>
                           </div>
                           <h2 className="font-bold text-[#0F172A] leading-snug">{isAr ? art.titleAr : art.titleEn}</h2>
                           <p className="text-xs text-slate-600 leading-relaxed">{isAr ? art.descAr : art.descEn}</p>
                         </div>
-                        <span className="text-xs font-bold text-[#0369A1] inline-flex items-center gap-1">
+                        <span className="text-xs font-bold text-[#0B63C4] inline-flex items-center gap-1">
                           {t.common.readMore} <DirArrow className="w-3.5 h-3.5" />
                         </span>
                       </div>

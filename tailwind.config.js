@@ -5,14 +5,15 @@ export default {
     extend: {
       colors: {
         ink: '#0F172A',
-        medical: '#0369A1',
-        skyaccent: '#0284C7',
+        medical: '#0B63C4',
+        skyaccent: '#1283E0',
         paper: '#F8FAFC',
       },
       fontFamily: {
-        sans: ['"IBM Plex Sans"', '"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
-        arabic: ['"IBM Plex Sans Arabic"', '"IBM Plex Sans"', 'system-ui', 'sans-serif'],
-        serif: ['"Source Serif 4"', '"IBM Plex Sans Arabic"', 'Georgia', 'serif'],
+        display: ['Alexandria', 'sans-serif'],
+        sans: ['"Readex Pro"', '"Readex Pro"', 'system-ui', 'sans-serif'],
+        arabic: ['"Readex Pro"', '"Readex Pro"', 'system-ui', 'sans-serif'],
+        serif: ['"Alexandria"', '"Readex Pro"', 'Georgia', 'serif'],
       },
     },
   },

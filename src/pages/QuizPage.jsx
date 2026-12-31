@@ -38,10 +38,10 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                       <div className="space-y-2">
                         <div className="flex items-center justify-between text-xs font-bold text-slate-500">
                           <span>{t.quiz.question} {quizIdx + 1} {t.quiz.of} {filteredQuiz.length}</span>
-                          <span className="text-[#0369A1]">{q.subject}</span>
+                          <span className="text-[#0B63C4]">{q.subject}</span>
                         </div>
                         <div className="h-2 bg-[#F8FAFC] rounded-full overflow-hidden">
-                          <div className="h-full bg-[#0369A1] transition-all duration-300" style={{ width: `${pct}%` }} />
+                          <div className="h-full bg-[#0B63C4] transition-all duration-300" style={{ width: `${pct}%` }} />
                         </div>
                       </div>
 
@@ -58,13 +58,13 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                               onClick={() => setQuizAnswers((prev) => ({ ...prev, [q.id]: i }))}
                               className={`w-full text-start p-4 rounded-2xl border-2 text-sm font-semibold transition-all flex items-center gap-3 ${
                                 isChosen
-                                  ? 'border-[#0369A1] bg-[#0369A1]/10 text-[#0F172A]'
+                                  ? 'border-[#0B63C4] bg-[#0B63C4]/10 text-[#0F172A]'
                                   : 'border-slate-200 bg-white hover:border-slate-300 text-slate-700'
                               }`}
                             >
                               <span
                                 className={`w-7 h-7 rounded-lg text-xs font-extrabold flex items-center justify-center shrink-0 ${
-                                  isChosen ? 'bg-[#0369A1] text-white' : 'bg-[#F8FAFC] text-[#0F172A]'
+                                  isChosen ? 'bg-[#0B63C4] text-white' : 'bg-[#F8FAFC] text-[#0F172A]'
                                 }`}
                               >
                                 {String.fromCharCode(65 + i)}
@@ -85,7 +85,7 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                               idx === quizIdx
                                 ? 'bg-[#0F172A] text-white'
                                 : quizAnswers[item.id] !== undefined
-                                ? 'bg-[#0369A1]/20 text-[#0F172A]'
+                                ? 'bg-[#0B63C4]/20 text-[#0F172A]'
                                 : 'bg-[#F8FAFC] text-slate-500'
                             }`}
                           >
@@ -114,7 +114,7 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                         ) : (
                           <button
                             onClick={() => setQuizSubmitted(true)}
-                            className="px-6 py-2.5 rounded-xl bg-[#0369A1] hover:bg-[#075985] text-white font-bold text-sm shadow-md"
+                            className="px-6 py-2.5 rounded-xl bg-[#0B63C4] hover:bg-[#075985] text-white font-bold text-sm shadow-md"
                           >
                             {t.quiz.submit}
                           </button>
@@ -126,7 +126,7 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
               ) : (
                 <div className="space-y-6">
                   <div className="text-center space-y-3 py-4">
-                    <div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-[#0F172A] to-[#0369A1] text-white flex flex-col items-center justify-center shadow-lg">
+                    <div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-[#0F172A] to-[#0B63C4] text-white flex flex-col items-center justify-center shadow-lg">
                       <span className="text-2xl font-extrabold">
                         {Math.round((quizScore / filteredQuiz.length) * 100)}%
                       </span>

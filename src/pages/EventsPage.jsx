@@ -28,7 +28,7 @@ export default function EventsPage({ isAr, t, eventFilter, setEventFilter, filte
                   <div key={ev.id} className="bg-white rounded-3xl p-6 border border-slate-200/70 shadow-sm flex flex-col justify-between gap-4">
                     <div className="space-y-3">
                       <div className="flex items-center justify-between text-xs">
-                        <span className="px-2.5 py-0.5 rounded-full bg-[#0369A1]/10 text-[#0369A1] font-bold">
+                        <span className="px-2.5 py-0.5 rounded-full bg-[#0B63C4]/10 text-[#0B63C4] font-bold">
                           {isAr ? ev.categoryAr : ev.category}
                         </span>
                         <span className="font-bold text-slate-500">{ev.date}</span>
@@ -36,7 +36,7 @@ export default function EventsPage({ isAr, t, eventFilter, setEventFilter, filte
                       <h3 className="font-bold text-[#0F172A]">{isAr ? ev.titleAr : ev.titleEn}</h3>
                       <p className="text-xs text-slate-600 leading-relaxed">{isAr ? ev.descAr : ev.descEn}</p>
                       <div className="text-xs text-slate-500 flex items-center gap-1.5">
-                        <MapPin className="w-3.5 h-3.5 text-[#0369A1]" />
+                        <MapPin className="w-3.5 h-3.5 text-[#0B63C4]" />
                         <span>{isAr ? ev.locationAr : ev.locationEn}</span>
                       </div>
                     </div>
@@ -50,7 +50,7 @@ export default function EventsPage({ isAr, t, eventFilter, setEventFilter, filte
                       <button
                         onClick={() => toggleSaveEvent(ev.id)}
                         className={`px-3 py-2 rounded-xl text-xs font-bold transition-colors ${
-                          reminded ? 'bg-[#0369A1] text-white' : 'border border-slate-200 text-slate-600 hover:bg-slate-50'
+                          reminded ? 'bg-[#0B63C4] text-white' : 'border border-slate-200 text-slate-600 hover:bg-slate-50'
                         }`}
                       >
                         {reminded ? t.common.saved : t.common.save}

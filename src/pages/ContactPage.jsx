@@ -31,7 +31,7 @@ export default function ContactPage({ t, contactTab, setContactTab, formState, s
                     <input
                       value={formState.name}
                       onChange={(e) => setFormState({ ...formState, name: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0369A1]"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0B63C4]"
                     />
                   </div>
                   <div>
@@ -40,7 +40,7 @@ export default function ContactPage({ t, contactTab, setContactTab, formState, s
                       type="email"
                       value={formState.email}
                       onChange={(e) => setFormState({ ...formState, email: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0369A1]"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0B63C4]"
                     />
                   </div>
                 </div>
@@ -49,7 +49,7 @@ export default function ContactPage({ t, contactTab, setContactTab, formState, s
                   <input
                     value={formState.subject}
                     onChange={(e) => setFormState({ ...formState, subject: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0369A1]"
+                    className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0B63C4]"
                   />
                 </div>
                 <div>
@@ -58,12 +58,12 @@ export default function ContactPage({ t, contactTab, setContactTab, formState, s
                     rows={4}
                     value={formState.message}
                     onChange={(e) => setFormState({ ...formState, message: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0369A1]"
+                    className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-sm focus:outline-none focus:border-[#0B63C4]"
                   />
                 </div>
                 <button
                   type="submit"
-                  className="w-full py-3 rounded-xl bg-[#0369A1] hover:bg-[#075985] text-white font-bold text-sm shadow-md flex items-center justify-center gap-2 transition-all"
+                  className="w-full py-3 rounded-xl bg-[#0B63C4] hover:bg-[#075985] text-white font-bold text-sm shadow-md flex items-center justify-center gap-2 transition-all"
                 >
                   <Send className="w-4 h-4" />
                   <span>{t.contact.submit}</span>
