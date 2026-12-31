@@ -4,9 +4,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        navy: '#0B2B45',
-        teal: '#16A6A1',
-        soft: '#F3F8FC',
+        ink: '#0F172A',
+        medical: '#0369A1',
+        skyaccent: '#0284C7',
+        paper: '#F8FAFC',
       },
       fontFamily: {
         sans: ['Inter', 'Cairo', 'system-ui', 'sans-serif'],

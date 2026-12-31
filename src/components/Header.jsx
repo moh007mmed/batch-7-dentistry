@@ -33,8 +33,8 @@ export default function Header({
                 onClick={() => navigate(item.id)}
                 className={`px-3.5 py-2 rounded-xl text-sm font-semibold transition-all whitespace-nowrap ${
                   active
-                    ? 'bg-[#0B2B45] text-white shadow-sm'
-                    : 'text-slate-600 hover:bg-slate-100 hover:text-[#0B2B45]'
+                    ? 'bg-[#0F172A] text-white shadow-sm'
+                    : 'text-slate-600 hover:bg-slate-100 hover:text-[#0F172A]'
                 }`}
               >
                 {item.label}
@@ -47,8 +47,8 @@ export default function Header({
               onClick={() => setMoreMenuOpen((v) => !v)}
               className={`px-3.5 py-2 rounded-xl text-sm font-semibold flex items-center gap-1 transition-all whitespace-nowrap ${
                 secondaryNav.some((s) => s.id === page)
-                  ? 'bg-[#16A6A1]/15 text-[#0B2B45]'
-                  : 'text-slate-600 hover:bg-slate-100 hover:text-[#0B2B45]'
+                  ? 'bg-[#0369A1]/15 text-[#0F172A]'
+                  : 'text-slate-600 hover:bg-slate-100 hover:text-[#0F172A]'
               }`}
             >
               {t.nav.more}
@@ -68,7 +68,7 @@ export default function Header({
                       onClick={() => navigate(item.id)}
                       className={`w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium transition-colors ${
                         page === item.id
-                          ? 'bg-[#F3F8FC] text-[#16A6A1] font-semibold'
+                          ? 'bg-[#F8FAFC] text-[#0369A1] font-semibold'
                           : 'text-slate-700 hover:bg-slate-50'
                       }`}
                     >
@@ -86,14 +86,14 @@ export default function Header({
           <button
             onClick={() => setSearchOpen(true)}
             aria-label={t.common.search}
-            className="p-2 rounded-xl text-slate-600 hover:bg-slate-100 hover:text-[#0B2B45] transition-colors"
+            className="p-2 rounded-xl text-slate-600 hover:bg-slate-100 hover:text-[#0F172A] transition-colors"
           >
             <Search className="w-5 h-5" />
           </button>
 
           <button
             onClick={() => setLang(isAr ? 'en' : 'ar')}
-            className="px-3 py-1.5 rounded-xl border border-slate-200 bg-[#F3F8FC] hover:bg-[#16A6A1] hover:text-white hover:border-[#16A6A1] text-xs font-bold flex items-center gap-1.5 transition-all"
+            className="px-3 py-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] hover:bg-[#0369A1] hover:text-white hover:border-[#0369A1] text-xs font-bold flex items-center gap-1.5 transition-all"
           >
             <Globe className="w-3.5 h-3.5" />
             <span>{isAr ? 'EN' : 'عربي'}</span>
@@ -102,7 +102,7 @@ export default function Header({
           <button
             onClick={() => setMobileMenuOpen((v) => !v)}
             aria-label="Menu"
-            className="lg:hidden p-2 rounded-xl text-[#0B2B45] hover:bg-slate-100"
+            className="lg:hidden p-2 rounded-xl text-[#0F172A] hover:bg-slate-100"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -118,8 +118,8 @@ export default function Header({
                 onClick={() => navigate(item.id)}
                 className={`px-3 py-2.5 rounded-xl text-sm font-semibold text-start transition-colors ${
                   page === item.id
-                    ? 'bg-[#0B2B45] text-white'
-                    : 'bg-[#F3F8FC] text-[#0B2B45] hover:bg-slate-200/60'
+                    ? 'bg-[#0F172A] text-white'
+                    : 'bg-[#F8FAFC] text-[#0F172A] hover:bg-slate-200/60'
                 }`}
               >
                 {item.label}

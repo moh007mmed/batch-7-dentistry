@@ -28,10 +28,10 @@ export default function Modals({
     <>
       {/* Global Search Modal */}
       {searchOpen && (
-        <div className="fixed inset-0 z-50 bg-[#0B2B45]/60 backdrop-blur-sm p-4 flex items-start justify-center pt-20" onClick={() => setSearchOpen(false)}>
+        <div className="fixed inset-0 z-50 bg-[#0F172A]/60 backdrop-blur-sm p-4 flex items-start justify-center pt-20" onClick={() => setSearchOpen(false)}>
           <div className="bg-white rounded-3xl w-full max-w-xl shadow-2xl p-5 space-y-4" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
-              <Search className="w-5 h-5 text-[#16A6A1]" />
+              <Search className="w-5 h-5 text-[#0369A1]" />
               <input
                 autoFocus
                 value={searchQuery}
@@ -53,10 +53,10 @@ export default function Modals({
                   <button
                     key={idx}
                     onClick={res.action}
-                    className="w-full text-start p-3 rounded-xl hover:bg-[#F3F8FC] flex items-center justify-between gap-2"
+                    className="w-full text-start p-3 rounded-xl hover:bg-[#F8FAFC] flex items-center justify-between gap-2"
                   >
-                    <span className="text-sm font-semibold text-[#0B2B45]">{res.label}</span>
-                    <span className="text-[11px] font-bold text-[#16A6A1] bg-[#16A6A1]/10 px-2 py-0.5 rounded-full shrink-0">
+                    <span className="text-sm font-semibold text-[#0F172A]">{res.label}</span>
+                    <span className="text-[11px] font-bold text-[#0369A1] bg-[#0369A1]/10 px-2 py-0.5 rounded-full shrink-0">
                       {res.type}
                     </span>
                   </button>
@@ -69,20 +69,20 @@ export default function Modals({
 
       {/* Library Resource Modal */}
       {activeResource && (
-        <div className="fixed inset-0 z-50 bg-[#0B2B45]/60 backdrop-blur-sm p-4 flex items-center justify-center" onClick={() => setActiveResource(null)}>
+        <div className="fixed inset-0 z-50 bg-[#0F172A]/60 backdrop-blur-sm p-4 flex items-center justify-center" onClick={() => setActiveResource(null)}>
           <div className="bg-white rounded-3xl w-full max-w-lg p-6 shadow-2xl space-y-4" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-start justify-between gap-3">
               <div>
-                <span className="text-[11px] font-bold text-[#16A6A1]">{activeResource.year} • {isAr ? activeResource.subjectAr : activeResource.subject}</span>
-                <h3 className="text-lg font-extrabold text-[#0B2B45] mt-1">{isAr ? activeResource.titleAr : activeResource.titleEn}</h3>
+                <span className="text-[11px] font-bold text-[#0369A1]">{activeResource.year} • {isAr ? activeResource.subjectAr : activeResource.subject}</span>
+                <h3 className="text-lg font-extrabold text-[#0F172A] mt-1">{isAr ? activeResource.titleAr : activeResource.titleEn}</h3>
               </div>
               <button onClick={() => setActiveResource(null)} className="p-1.5 rounded-xl hover:bg-slate-100">
                 <X className="w-5 h-5 text-slate-500" />
               </button>
             </div>
             <p className="text-sm text-slate-600 leading-relaxed">{isAr ? activeResource.descAr : activeResource.descEn}</p>
-            <div className="p-3.5 rounded-2xl bg-[#F3F8FC] text-xs text-slate-600 flex items-start gap-2">
-              <Info className="w-4 h-4 text-[#16A6A1] shrink-0 mt-0.5" />
+            <div className="p-3.5 rounded-2xl bg-[#F8FAFC] text-xs text-slate-600 flex items-start gap-2">
+              <Info className="w-4 h-4 text-[#0369A1] shrink-0 mt-0.5" />
               <span>{t.library.downloadInfo}</span>
             </div>
             <div className="flex gap-2 pt-2">
@@ -90,7 +90,7 @@ export default function Modals({
                 onClick={() => {
                   toggleSaveResource(activeResource.id);
                 }}
-                className="flex-1 py-2.5 rounded-xl bg-[#0B2B45] text-white text-xs font-bold"
+                className="flex-1 py-2.5 rounded-xl bg-[#0F172A] text-white text-xs font-bold"
               >
                 {savedIds.includes(activeResource.id) ? t.common.saved : t.common.save}
               </button>
@@ -107,12 +107,12 @@ export default function Modals({
 
       {/* Skill Guide Modal */}
       {activeSkill && (
-        <div className="fixed inset-0 z-50 bg-[#0B2B45]/65 backdrop-blur-sm p-4 flex items-center justify-center" onClick={() => setActiveSkill(null)}>
+        <div className="fixed inset-0 z-50 bg-[#0F172A]/65 backdrop-blur-sm p-4 flex items-center justify-center" onClick={() => setActiveSkill(null)}>
           <div className="bg-white rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl space-y-5" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-start justify-between gap-3">
               <div>
-                <span className="text-xs font-bold text-[#16A6A1]">{isAr ? activeSkill.levelAr : activeSkill.level} • {activeSkill.duration}</span>
-                <h3 className="text-2xl font-extrabold text-[#0B2B45] mt-1">{isAr ? activeSkill.titleAr : activeSkill.titleEn}</h3>
+                <span className="text-xs font-bold text-[#0369A1]">{isAr ? activeSkill.levelAr : activeSkill.level} • {activeSkill.duration}</span>
+                <h3 className="text-2xl font-extrabold text-[#0F172A] mt-1">{isAr ? activeSkill.titleAr : activeSkill.titleEn}</h3>
               </div>
               <button onClick={() => setActiveSkill(null)} className="p-1.5 rounded-xl hover:bg-slate-100">
                 <X className="w-5 h-5 text-slate-500" />
@@ -121,21 +121,21 @@ export default function Modals({
             <img src={activeSkill.image} alt="" className="w-full h-48 object-cover rounded-2xl" />
             <div className="space-y-4 text-sm">
               <div>
-                <h4 className="font-bold text-[#0B2B45] mb-1.5">{t.skills.objectives}</h4>
+                <h4 className="font-bold text-[#0F172A] mb-1.5">{t.skills.objectives}</h4>
                 <ul className="space-y-1 text-slate-700 list-disc list-inside">
                   {(isAr ? activeSkill.objectivesAr : activeSkill.objectivesEn).map((x, i) => <li key={i}>{x}</li>)}
                 </ul>
               </div>
               <div>
-                <h4 className="font-bold text-[#0B2B45] mb-1.5">{t.skills.tools}</h4>
+                <h4 className="font-bold text-[#0F172A] mb-1.5">{t.skills.tools}</h4>
                 <div className="flex flex-wrap gap-2">
                   {(isAr ? activeSkill.toolsAr : activeSkill.toolsEn).map((x, i) => (
-                    <span key={i} className="px-3 py-1 rounded-full bg-[#F3F8FC] text-xs font-semibold">{x}</span>
+                    <span key={i} className="px-3 py-1 rounded-full bg-[#F8FAFC] text-xs font-semibold">{x}</span>
                   ))}
                 </div>
               </div>
               <div>
-                <h4 className="font-bold text-[#0B2B45] mb-1.5">{t.skills.steps}</h4>
+                <h4 className="font-bold text-[#0F172A] mb-1.5">{t.skills.steps}</h4>
                 <ol className="space-y-1.5 text-slate-700 list-decimal list-inside">
                   {(isAr ? activeSkill.stepsAr : activeSkill.stepsEn).map((x, i) => <li key={i}>{x}</li>)}
                 </ol>
@@ -161,23 +161,23 @@ export default function Modals({
 
       {/* Event Details Modal */}
       {activeEvent && (
-        <div className="fixed inset-0 z-50 bg-[#0B2B45]/60 backdrop-blur-sm p-4 flex items-center justify-center" onClick={() => setActiveEvent(null)}>
+        <div className="fixed inset-0 z-50 bg-[#0F172A]/60 backdrop-blur-sm p-4 flex items-center justify-center" onClick={() => setActiveEvent(null)}>
           <div className="bg-white rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-4" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-start justify-between gap-2">
-              <span className="text-xs font-bold text-[#16A6A1]">{activeEvent.date}</span>
+              <span className="text-xs font-bold text-[#0369A1]">{activeEvent.date}</span>
               <button onClick={() => setActiveEvent(null)} className="p-1 rounded-lg hover:bg-slate-100">
                 <X className="w-5 h-5 text-slate-500" />
               </button>
             </div>
-            <h3 className="text-xl font-extrabold text-[#0B2B45]">{isAr ? activeEvent.titleAr : activeEvent.titleEn}</h3>
+            <h3 className="text-xl font-extrabold text-[#0F172A]">{isAr ? activeEvent.titleAr : activeEvent.titleEn}</h3>
             <p className="text-sm text-slate-600">{isAr ? activeEvent.descAr : activeEvent.descEn}</p>
-            <div className="text-xs text-slate-500 flex items-center gap-1.5 bg-[#F3F8FC] p-3 rounded-xl">
-              <MapPin className="w-4 h-4 text-[#16A6A1]" />
+            <div className="text-xs text-slate-500 flex items-center gap-1.5 bg-[#F8FAFC] p-3 rounded-xl">
+              <MapPin className="w-4 h-4 text-[#0369A1]" />
               <span>{isAr ? activeEvent.locationAr : activeEvent.locationEn}</span>
             </div>
             <button
               onClick={() => toggleSaveEvent(activeEvent.id)}
-              className="w-full py-2.5 rounded-xl bg-[#16A6A1] text-white font-bold text-sm"
+              className="w-full py-2.5 rounded-xl bg-[#0369A1] text-white font-bold text-sm"
             >
               {savedEvents.includes(activeEvent.id) ? t.common.saved : t.common.save}
             </button>
@@ -187,7 +187,7 @@ export default function Modals({
 
       {/* Gallery Lightbox */}
       {lightboxIdx !== null && filteredGallery[lightboxIdx] && (
-        <div className="fixed inset-0 z-50 bg-[#0B2B45]/90 backdrop-blur-md p-4 flex items-center justify-center" onClick={() => setLightboxIdx(null)}>
+        <div className="fixed inset-0 z-50 bg-[#0F172A]/90 backdrop-blur-md p-4 flex items-center justify-center" onClick={() => setLightboxIdx(null)}>
           <div className="max-w-3xl w-full space-y-3" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center justify-between text-white">
               <div className="font-bold text-sm">{isAr ? filteredGallery[lightboxIdx].titleAr : filteredGallery[lightboxIdx].titleEn}</div>
@@ -203,8 +203,8 @@ export default function Modals({
 
       {/* Toast Notification */}
       {toast && (
-        <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-[#0B2B45] text-white px-5 py-3 rounded-2xl shadow-xl border border-white/15 text-xs sm:text-sm font-semibold flex items-center gap-2 max-w-[90vw]">
-          <CheckCircle2 className="w-4 h-4 text-[#5EEAD4] shrink-0" />
+        <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-[#0F172A] text-white px-5 py-3 rounded-2xl shadow-xl border border-white/15 text-xs sm:text-sm font-semibold flex items-center gap-2 max-w-[90vw]">
+          <CheckCircle2 className="w-4 h-4 text-[#0284C7] shrink-0" />
           <span>{toast}</span>
         </div>
       )}

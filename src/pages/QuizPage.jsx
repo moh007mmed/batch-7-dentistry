@@ -5,7 +5,7 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
   return (
     <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-6">
             <div className="text-center space-y-2">
-              <h1 className="text-3xl font-extrabold text-[#0B2B45]">{t.quiz.title}</h1>
+              <h1 className="text-3xl font-extrabold text-[#0F172A]">{t.quiz.title}</h1>
               <p className="text-sm text-slate-600">{t.quiz.subtitle}</p>
             </div>
 
@@ -17,7 +17,7 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                   onClick={() => resetQuiz(subj)}
                   className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all ${
                     quizSubject === subj
-                      ? 'bg-[#0B2B45] text-white'
+                      ? 'bg-[#0F172A] text-white'
                       : 'bg-white border border-slate-200 text-slate-600 hover:bg-slate-50'
                   }`}
                 >
@@ -38,14 +38,14 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                       <div className="space-y-2">
                         <div className="flex items-center justify-between text-xs font-bold text-slate-500">
                           <span>{t.quiz.question} {quizIdx + 1} {t.quiz.of} {filteredQuiz.length}</span>
-                          <span className="text-[#16A6A1]">{q.subject}</span>
+                          <span className="text-[#0369A1]">{q.subject}</span>
                         </div>
-                        <div className="h-2 bg-[#F3F8FC] rounded-full overflow-hidden">
-                          <div className="h-full bg-[#16A6A1] transition-all duration-300" style={{ width: `${pct}%` }} />
+                        <div className="h-2 bg-[#F8FAFC] rounded-full overflow-hidden">
+                          <div className="h-full bg-[#0369A1] transition-all duration-300" style={{ width: `${pct}%` }} />
                         </div>
                       </div>
 
-                      <h2 className="text-lg sm:text-xl font-bold text-[#0B2B45] leading-relaxed">
+                      <h2 className="text-lg sm:text-xl font-bold text-[#0F172A] leading-relaxed">
                         {isAr ? q.questionAr : q.questionEn}
                       </h2>
 
@@ -58,13 +58,13 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                               onClick={() => setQuizAnswers((prev) => ({ ...prev, [q.id]: i }))}
                               className={`w-full text-start p-4 rounded-2xl border-2 text-sm font-semibold transition-all flex items-center gap-3 ${
                                 isChosen
-                                  ? 'border-[#16A6A1] bg-[#16A6A1]/10 text-[#0B2B45]'
+                                  ? 'border-[#0369A1] bg-[#0369A1]/10 text-[#0F172A]'
                                   : 'border-slate-200 bg-white hover:border-slate-300 text-slate-700'
                               }`}
                             >
                               <span
                                 className={`w-7 h-7 rounded-lg text-xs font-extrabold flex items-center justify-center shrink-0 ${
-                                  isChosen ? 'bg-[#16A6A1] text-white' : 'bg-[#F3F8FC] text-[#0B2B45]'
+                                  isChosen ? 'bg-[#0369A1] text-white' : 'bg-[#F8FAFC] text-[#0F172A]'
                                 }`}
                               >
                                 {String.fromCharCode(65 + i)}
@@ -83,10 +83,10 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                             onClick={() => setQuizIdx(idx)}
                             className={`w-8 h-8 rounded-lg text-xs font-bold transition-all ${
                               idx === quizIdx
-                                ? 'bg-[#0B2B45] text-white'
+                                ? 'bg-[#0F172A] text-white'
                                 : quizAnswers[item.id] !== undefined
-                                ? 'bg-[#16A6A1]/20 text-[#0B2B45]'
-                                : 'bg-[#F3F8FC] text-slate-500'
+                                ? 'bg-[#0369A1]/20 text-[#0F172A]'
+                                : 'bg-[#F8FAFC] text-slate-500'
                             }`}
                           >
                             {idx + 1}
@@ -99,7 +99,7 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                         <button
                           disabled={quizIdx === 0}
                           onClick={() => setQuizIdx((v) => Math.max(0, v - 1))}
-                          className="px-4 py-2.5 rounded-xl bg-[#F3F8FC] text-[#0B2B45] font-bold text-sm disabled:opacity-40"
+                          className="px-4 py-2.5 rounded-xl bg-[#F8FAFC] text-[#0F172A] font-bold text-sm disabled:opacity-40"
                         >
                           {t.quiz.prev}
                         </button>
@@ -107,14 +107,14 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                         {quizIdx < filteredQuiz.length - 1 ? (
                           <button
                             onClick={() => setQuizIdx((v) => Math.min(filteredQuiz.length - 1, v + 1))}
-                            className="px-5 py-2.5 rounded-xl bg-[#0B2B45] text-white font-bold text-sm"
+                            className="px-5 py-2.5 rounded-xl bg-[#0F172A] text-white font-bold text-sm"
                           >
                             {t.quiz.next}
                           </button>
                         ) : (
                           <button
                             onClick={() => setQuizSubmitted(true)}
-                            className="px-6 py-2.5 rounded-xl bg-[#16A6A1] hover:bg-[#128E89] text-white font-bold text-sm shadow-md"
+                            className="px-6 py-2.5 rounded-xl bg-[#0369A1] hover:bg-[#075985] text-white font-bold text-sm shadow-md"
                           >
                             {t.quiz.submit}
                           </button>
@@ -126,7 +126,7 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
               ) : (
                 <div className="space-y-6">
                   <div className="text-center space-y-3 py-4">
-                    <div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-[#0B2B45] to-[#16A6A1] text-white flex flex-col items-center justify-center shadow-lg">
+                    <div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-[#0F172A] to-[#0369A1] text-white flex flex-col items-center justify-center shadow-lg">
                       <span className="text-2xl font-extrabold">
                         {Math.round((quizScore / filteredQuiz.length) * 100)}%
                       </span>
@@ -134,17 +134,17 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                         {quizScore}/{filteredQuiz.length}
                       </span>
                     </div>
-                    <h2 className="text-2xl font-extrabold text-[#0B2B45]">{t.quiz.scoreTitle}</h2>
+                    <h2 className="text-2xl font-extrabold text-[#0F172A]">{t.quiz.scoreTitle}</h2>
                     <div className="flex flex-wrap justify-center gap-3 pt-2">
                       <button
                         onClick={() => setQuizReviewMode((v) => !v)}
-                        className="px-5 py-2.5 rounded-xl bg-[#0B2B45] text-white text-sm font-bold"
+                        className="px-5 py-2.5 rounded-xl bg-[#0F172A] text-white text-sm font-bold"
                       >
                         {t.quiz.review}
                       </button>
                       <button
                         onClick={() => resetQuiz()}
-                        className="px-5 py-2.5 rounded-xl bg-[#F3F8FC] border border-slate-200 text-[#0B2B45] text-sm font-bold inline-flex items-center gap-1.5"
+                        className="px-5 py-2.5 rounded-xl bg-[#F8FAFC] border border-slate-200 text-[#0F172A] text-sm font-bold inline-flex items-center gap-1.5"
                       >
                         <RotateCcw className="w-4 h-4" />
                         {t.quiz.retry}
@@ -158,9 +158,9 @@ export default function QuizPage({ isAr, t, quizSubject, resetQuiz, filteredQuiz
                         const userAns = quizAnswers[q.id];
                         const isCorrect = userAns === q.answer;
                         return (
-                          <div key={q.id} className="p-4 rounded-2xl bg-[#F3F8FC] space-y-2">
+                          <div key={q.id} className="p-4 rounded-2xl bg-[#F8FAFC] space-y-2">
                             <div className="flex items-start justify-between gap-2">
-                              <h3 className="font-bold text-sm text-[#0B2B45]">
+                              <h3 className="font-bold text-sm text-[#0F172A]">
                                 {idx + 1}. {isAr ? q.questionAr : q.questionEn}
                               </h3>
                               {isCorrect ? (
